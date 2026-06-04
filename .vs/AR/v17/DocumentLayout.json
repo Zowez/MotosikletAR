@@ -1,0 +1,101 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\nmndg\\AR\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FA328BBD-B798-4854-C54F-D8119A2987F2}|Assembly-CSharp.csproj|c:\\users\\nmndg\\ar\\assets\\scripts\\pulseindicator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FA328BBD-B798-4854-C54F-D8119A2987F2}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\pulseindicator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA328BBD-B798-4854-C54F-D8119A2987F2}|Assembly-CSharp.csproj|C:\\Users\\nmndg\\AR\\assets\\scripts\\infopanelui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FA328BBD-B798-4854-C54F-D8119A2987F2}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\infopanelui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA328BBD-B798-4854-C54F-D8119A2987F2}|Assembly-CSharp.csproj|C:\\Users\\nmndg\\AR\\assets\\scripts\\arparttagger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FA328BBD-B798-4854-C54F-D8119A2987F2}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\arparttagger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA328BBD-B798-4854-C54F-D8119A2987F2}|Assembly-CSharp.csproj|C:\\Users\\nmndg\\AR\\assets\\scripts\\arplacementcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FA328BBD-B798-4854-C54F-D8119A2987F2}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\arplacementcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA328BBD-B798-4854-C54F-D8119A2987F2}|Assembly-CSharp.csproj|C:\\Users\\nmndg\\AR\\assets\\scripts\\partinfopanel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FA328BBD-B798-4854-C54F-D8119A2987F2}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\partinfopanel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "PulseIndicator.cs",
+              "DocumentMoniker": "C:\\Users\\nmndg\\AR\\Assets\\Scripts\\PulseIndicator.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\PulseIndicator.cs",
+              "ToolTip": "C:\\Users\\nmndg\\AR\\Assets\\Scripts\\PulseIndicator.cs",
+              "RelativeToolTip": "Assets\\Scripts\\PulseIndicator.cs",
+              "ViewState": "AgIAADAAAAAAAAAAAAAuwGMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-31T11:47:19.75Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "InfoPanelUI.cs",
+              "DocumentMoniker": "C:\\Users\\nmndg\\AR\\Assets\\Scripts\\InfoPanelUI.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\InfoPanelUI.cs",
+              "ToolTip": "C:\\Users\\nmndg\\AR\\Assets\\Scripts\\InfoPanelUI.cs",
+              "RelativeToolTip": "Assets\\Scripts\\InfoPanelUI.cs",
+              "ViewState": "AgIAAEEAAAAAAAAAAAAuwFwAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-31T10:53:29.757Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ARPartTagger.cs",
+              "DocumentMoniker": "C:\\Users\\nmndg\\AR\\Assets\\Scripts\\ARPartTagger.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\ARPartTagger.cs",
+              "ToolTip": "C:\\Users\\nmndg\\AR\\Assets\\Scripts\\ARPartTagger.cs",
+              "RelativeToolTip": "Assets\\Scripts\\ARPartTagger.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-31T10:53:27.944Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "PartInfoPanel.cs",
+              "DocumentMoniker": "C:\\Users\\nmndg\\AR\\Assets\\Scripts\\PartInfoPanel.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\PartInfoPanel.cs",
+              "ToolTip": "C:\\Users\\nmndg\\AR\\Assets\\Scripts\\PartInfoPanel.cs",
+              "RelativeToolTip": "Assets\\Scripts\\PartInfoPanel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T23:43:26.494Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ARPlacementController.cs",
+              "DocumentMoniker": "C:\\Users\\nmndg\\AR\\Assets\\Scripts\\ARPlacementController.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\ARPlacementController.cs",
+              "ToolTip": "C:\\Users\\nmndg\\AR\\Assets\\Scripts\\ARPlacementController.cs",
+              "RelativeToolTip": "Assets\\Scripts\\ARPlacementController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T23:41:42.706Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

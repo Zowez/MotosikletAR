@@ -1,0 +1,1117 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &1616241323416581861
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1725559357518972788}
+  m_Layer: 0
+  m_Name: rs200
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1725559357518972788
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1616241323416581861}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0.0012049541, y: -0.032101724, z: 0.01447472}
+  m_LocalScale: {x: 1.2, y: 1.2, z: 1.2}
+  m_ConstrainProportionsScale: 1
+  m_Children:
+  - {fileID: 8594120518671348783}
+  - {fileID: 8373085642501411999}
+  - {fileID: 4449717213599382051}
+  - {fileID: 338246722569972078}
+  - {fileID: 5041110010715005596}
+  - {fileID: 7758305203214927367}
+  - {fileID: 6536471296101796902}
+  - {fileID: 5050154468814125663}
+  - {fileID: 8042552135841041616}
+  - {fileID: 6836199960967462509}
+  - {fileID: 3660557624265605952}
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &1716655883777402442
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 8373085642501411999}
+  - component: {fileID: 153232541690479255}
+  - component: {fileID: 537084127218419612}
+  - component: {fileID: 8728215534836440168}
+  m_Layer: 0
+  m_Name: OnTekerlek_Collider
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &8373085642501411999
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1716655883777402442}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0.0000000063058, y: -0.23699999, z: 0.59299994}
+  m_LocalScale: {x: 0.21793817, y: 0.17058843, z: 0.2593673}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1725559357518972788}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!65 &153232541690479255
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1716655883777402442}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 1, y: 1, z: 1}
+  m_Center: {x: 0, y: 0, z: 0}
+--- !u!114 &537084127218419612
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1716655883777402442}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 776f6140f70682f46affd69501cb7e13, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  partInfo:
+    partName: "\xD6n Tekerlek & Lastik"
+    description: "RS200'de \xF6nde 100/80-17 \xF6l\xE7\xFCs\xFCnde tubeless (\u015Fambrelsiz)
+      lastik bulunur. Yol tutu\u015Fu ve y\xF6nlendirme kararl\u0131l\u0131\u011F\u0131
+      sa\u011Flar."
+    maintenanceTip: "Hava bas\u0131nc\u0131n\u0131 d\xFCzenli olarak 25 PSI seviyesinde
+      tutun. Di\u015F derinli\u011Fi 2 mm'nin alt\u0131na d\xFC\u015Ft\xFC\u011F\xFCnde
+      lasti\u011Fi mutlaka de\u011Fi\u015Ftirin."
+    icon: {fileID: 0}
+  pulseIndicator: {fileID: 0}
+--- !u!114 &8728215534836440168
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1716655883777402442}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3e18225639834b343bb00c27c1678941, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  ringRadius: 0.08
+  minScale: 0.08
+  maxScale: 0.13
+  pulseSpeed: 2
+  alwaysOnTopShader: {fileID: 4800000, guid: fa8fff465ec615c44aabcf13d980f963, type: 3}
+  normalColor: {r: 1, g: 0.55, b: 0, a: 0.9}
+  selectedColor: {r: 0, g: 0.85, b: 1, a: 1}
+--- !u!1 &3525542117359804707
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 3660557624265605952}
+  - component: {fileID: 1434438104871550844}
+  - component: {fileID: 1049420498837945158}
+  - component: {fileID: 4226343548001894427}
+  m_Layer: 0
+  m_Name: Motor_Collider
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &3660557624265605952
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3525542117359804707}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: -0.139, z: 0.022}
+  m_LocalScale: {x: 0.50465006, y: 0.08911396, z: 0.09203032}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1725559357518972788}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!65 &1434438104871550844
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3525542117359804707}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 1, y: 1, z: 1}
+  m_Center: {x: 0, y: 0, z: 0}
+--- !u!114 &1049420498837945158
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3525542117359804707}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3e18225639834b343bb00c27c1678941, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  ringRadius: 0.08
+  minScale: 0.08
+  maxScale: 0.13
+  pulseSpeed: 2
+  alwaysOnTopShader: {fileID: 4800000, guid: fa8fff465ec615c44aabcf13d980f963, type: 3}
+  normalColor: {r: 1, g: 0.55, b: 0, a: 0.9}
+  selectedColor: {r: 0, g: 0.85, b: 1, a: 1}
+--- !u!114 &4226343548001894427
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3525542117359804707}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 776f6140f70682f46affd69501cb7e13, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  partInfo:
+    partName: "Motor Blo\u011Fu"
+    description: "199.5 cc, tek silindirli, 4 valfli, S\u0131v\u0131 So\u011Futmal\u0131
+      ve 3 bujili (DTS-i) yak\u0131t enjeksiyonlu motordur. 24.5 PS g\xFC\xE7 \xFCretir."
+    maintenanceTip: "Motor ya\u011F\u0131n\u0131 (1.2 Litre, 20W-50 veya \xFCretici
+      onayl\u0131 sentetik) her 4.000-5.000 km'de bir de\u011Fi\u015Ftirin. Antifriz
+      (so\u011Futma s\u0131v\u0131s\u0131) seviyesini her s\xFCr\xFC\u015F \xF6ncesi
+      kontrol edin."
+    icon: {fileID: 0}
+  pulseIndicator: {fileID: 0}
+--- !u!1 &4150761078028633277
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 8594120518671348783}
+  m_Layer: 0
+  m_Name: world
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &8594120518671348783
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4150761078028633277}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 2116797618312303608}
+  m_Father: {fileID: 1725559357518972788}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &4903397295944456614
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 5050154468814125663}
+  - component: {fileID: 2359945503944733753}
+  - component: {fileID: 4008656479519353767}
+  - component: {fileID: 3127390268693850533}
+  m_Layer: 0
+  m_Name: ArkaAmortisor_Collider
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &5050154468814125663
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4903397295944456614}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0.000000007664, y: 0.074, z: -0.33599997}
+  m_LocalScale: {x: 0.1563103, y: 0.113739945, z: 0.116081126}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1725559357518972788}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!65 &2359945503944733753
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4903397295944456614}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 1, y: 1, z: 1}
+  m_Center: {x: 0, y: 0, z: 0}
+--- !u!114 &4008656479519353767
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4903397295944456614}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 776f6140f70682f46affd69501cb7e13, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  partInfo:
+    partName: "Arka S\xFCspansiyon"
+    description: "Konforlu ve spor bir s\xFCr\xFC\u015F i\xE7in gaz \u015Farjl\u0131,
+      Nitrox \xF6zellikli tekli arka amortis\xF6rd\xFCr (Monoshock)."
+    maintenanceTip: "S\xFCr\xFC\u015F tarz\u0131n\u0131za ve kilonuza g\xF6re amortis\xF6r
+      sertlik (\xF6n y\xFCkleme) ayar\u0131n\u0131 kademeli olarak yetkili serviste
+      ayarlatabilirsiniz. \xC7amur birikintilerini temiz tutun."
+    icon: {fileID: 0}
+  pulseIndicator: {fileID: 0}
+--- !u!114 &3127390268693850533
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4903397295944456614}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3e18225639834b343bb00c27c1678941, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  ringRadius: 0.08
+  minScale: 0.08
+  maxScale: 0.13
+  pulseSpeed: 2
+  alwaysOnTopShader: {fileID: 4800000, guid: fa8fff465ec615c44aabcf13d980f963, type: 3}
+  normalColor: {r: 1, g: 0.55, b: 0, a: 0.9}
+  selectedColor: {r: 0, g: 0.85, b: 1, a: 1}
+--- !u!1 &5161691620423262687
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 8042552135841041616}
+  - component: {fileID: 4553571908739627302}
+  - component: {fileID: 920682361448264982}
+  - component: {fileID: 5739976701321226676}
+  m_Layer: 0
+  m_Name: "\xD6nAmortisor_Collider"
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &8042552135841041616
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5161691620423262687}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0.0000000087311, y: 0.069, z: 0.50899994}
+  m_LocalScale: {x: 0.11002381, y: 0.078427896, z: 0.070990115}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1725559357518972788}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!65 &4553571908739627302
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5161691620423262687}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 1, y: 1, z: 1}
+  m_Center: {x: 0, y: 0, z: 0}
+--- !u!114 &920682361448264982
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5161691620423262687}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 776f6140f70682f46affd69501cb7e13, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  partInfo:
+    partName: "\xD6n S\xFCspansiyon"
+    description: "\xD6n tarafta darbeleri s\xF6n\xFCmleyen, 31 mm \xE7ap\u0131nda
+      geleneksel teleskopik \xE7atal (amortis\xF6r) sistemidir."
+    maintenanceTip: "Amortis\xF6r ke\xE7elerinde ya\u011F s\u0131z\u0131nt\u0131s\u0131
+      (terleme) olup olmad\u0131\u011F\u0131n\u0131 kontrol edin. Ke\xE7e ka\xE7\u0131r\u0131rsa
+      ya\u011F diske akabilir ve freni bozabilir."
+    icon: {fileID: 0}
+  pulseIndicator: {fileID: 0}
+--- !u!114 &5739976701321226676
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5161691620423262687}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3e18225639834b343bb00c27c1678941, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  ringRadius: 0.08
+  minScale: 0.08
+  maxScale: 0.13
+  pulseSpeed: 2
+  alwaysOnTopShader: {fileID: 4800000, guid: fa8fff465ec615c44aabcf13d980f963, type: 3}
+  normalColor: {r: 1, g: 0.55, b: 0, a: 0.9}
+  selectedColor: {r: 0, g: 0.85, b: 1, a: 1}
+--- !u!1 &5808281320692597123
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 7758305203214927367}
+  - component: {fileID: 2984347915679216489}
+  - component: {fileID: 5206662837714634212}
+  - component: {fileID: 8230266972728735228}
+  m_Layer: 0
+  m_Name: ArkaFren_Collider
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &7758305203214927367
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5808281320692597123}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: -0.17899999, y: -0.31099996, z: -0.14399998}
+  m_LocalScale: {x: 0.090993315, y: 0.06737843, z: 0.11799471}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1725559357518972788}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!65 &2984347915679216489
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5808281320692597123}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 1, y: 1, z: 1}
+  m_Center: {x: 0, y: 0, z: 0}
+--- !u!114 &5206662837714634212
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5808281320692597123}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 776f6140f70682f46affd69501cb7e13, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  partInfo:
+    partName: Arka Fren Sistemi
+    description: "G\xFCvenli yava\u015Flama i\xE7in arkada 230 mm \xE7ap\u0131nda
+      tek disk ve Bosch tek kanall\u0131 ABS (modele g\xF6re \xE7ift kanal) ile desteklenen
+      fren mekanizmas\u0131d\u0131r."
+    maintenanceTip: "Arka fren hidrolik seviyesini (DOT 4) d\xFCzenli kontrol edin.
+      Balata kal\u0131nl\u0131\u011F\u0131 1.5 mm'nin alt\u0131na indi\u011Finde
+      fren performans\u0131n\u0131n d\xFC\u015Fmemesi i\xE7in balatalar\u0131 yenileyin."
+    icon: {fileID: 0}
+  pulseIndicator: {fileID: 0}
+--- !u!114 &8230266972728735228
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5808281320692597123}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3e18225639834b343bb00c27c1678941, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  ringRadius: 0.08
+  minScale: 0.08
+  maxScale: 0.13
+  pulseSpeed: 2
+  alwaysOnTopShader: {fileID: 4800000, guid: fa8fff465ec615c44aabcf13d980f963, type: 3}
+  normalColor: {r: 1, g: 0.55, b: 0, a: 0.9}
+  selectedColor: {r: 0, g: 0.85, b: 1, a: 1}
+--- !u!1 &6262340757112899599
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 6836199960967462509}
+  - component: {fileID: 1950093365801014984}
+  - component: {fileID: 6261574262116643986}
+  - component: {fileID: 3524047088808323334}
+  m_Layer: 0
+  m_Name: Depo_Collider
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &6836199960967462509
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6262340757112899599}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: -9.7013e-10, y: 0.39999998, z: 0.108}
+  m_LocalScale: {x: 0.09342819, y: 0.11132113, z: 0.08297039}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1725559357518972788}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!65 &1950093365801014984
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6262340757112899599}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 1, y: 1, z: 1}
+  m_Center: {x: 0, y: 0, z: 0}
+--- !u!114 &6261574262116643986
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6262340757112899599}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 776f6140f70682f46affd69501cb7e13, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  partInfo:
+    partName: "Yak\u0131t Deposu"
+    description: "13 Litre kapasiteye sahip, RS200'\xFCn kal\u0131pl\u0131 ve kasl\u0131
+      g\xF6r\xFCn\xFCm\xFCn\xFC peki\u015Ftiren, tasar\u0131m\u0131 destekleyen yak\u0131t
+      tank\u0131d\u0131r."
+    maintenanceTip: "Depo kapa\u011F\u0131 etraf\u0131ndaki su tahliye deli\u011Finin
+      t\u0131kanmamas\u0131na dikkat edin, aksi halde depoya su ka\xE7abilir. \xC7izilmeleri
+      \xF6nlemek i\xE7in tank pad kullan\u0131n."
+    icon: {fileID: 0}
+  pulseIndicator: {fileID: 0}
+--- !u!114 &3524047088808323334
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6262340757112899599}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3e18225639834b343bb00c27c1678941, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  ringRadius: 0.08
+  minScale: 0.08
+  maxScale: 0.13
+  pulseSpeed: 2
+  alwaysOnTopShader: {fileID: 4800000, guid: fa8fff465ec615c44aabcf13d980f963, type: 3}
+  normalColor: {r: 1, g: 0.55, b: 0, a: 0.9}
+  selectedColor: {r: 0, g: 0.85, b: 1, a: 1}
+--- !u!1 &7068012936096034814
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 4449717213599382051}
+  - component: {fileID: 4380624934227735059}
+  - component: {fileID: 5436460060484794186}
+  - component: {fileID: 7771526867603658765}
+  m_Layer: 0
+  m_Name: ArkaTekerlek_Collider
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &4449717213599382051
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7068012936096034814}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0.0000000054327, y: -0.24199998, z: -0.6629999}
+  m_LocalScale: {x: 0.26098987, y: 0.18088655, z: 0.20391196}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1725559357518972788}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!65 &4380624934227735059
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7068012936096034814}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 1, y: 1, z: 1}
+  m_Center: {x: 0, y: 0, z: 0}
+--- !u!114 &5436460060484794186
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7068012936096034814}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 776f6140f70682f46affd69501cb7e13, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  partInfo:
+    partName: Arka Tekerlek & Lastik
+    description: "G\xFCc\xFC yola aktaran, arkada 130/70-17 \xF6l\xE7\xFCs\xFCnde
+      geni\u015F tabanl\u0131 tubeless lastiktir."
+    maintenanceTip: "Tek ba\u015F\u0131na s\xFCr\xFC\u015Flerde 28 PSI, art\xE7\u0131l\u0131
+      s\xFCr\xFC\u015Flerde ise 32 PSI bas\u0131n\xE7 uygulay\u0131n. Zincir ayar\u0131
+      yap\u0131l\u0131rken tekerle\u011Fin d\xFCz hizaland\u0131\u011F\u0131ndan
+      emin olun."
+    icon: {fileID: 0}
+  pulseIndicator: {fileID: 0}
+--- !u!114 &7771526867603658765
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7068012936096034814}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3e18225639834b343bb00c27c1678941, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  ringRadius: 0.08
+  minScale: 0.08
+  maxScale: 0.13
+  pulseSpeed: 2
+  alwaysOnTopShader: {fileID: 4800000, guid: fa8fff465ec615c44aabcf13d980f963, type: 3}
+  normalColor: {r: 1, g: 0.55, b: 0, a: 0.9}
+  selectedColor: {r: 0, g: 0.85, b: 1, a: 1}
+--- !u!1 &7639451647657666269
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2116797618312303608}
+  - component: {fileID: 4101414769603371086}
+  - component: {fileID: 3188636458300744597}
+  m_Layer: 0
+  m_Name: tmpk6r19r8gobj
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &2116797618312303608
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7639451647657666269}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 8594120518671348783}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!33 &4101414769603371086
+MeshFilter:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7639451647657666269}
+  m_Mesh: {fileID: 1050908021570271116, guid: bfcdae02588fe9f41ace0f6a381422ec, type: 3}
+--- !u!23 &3188636458300744597
+MeshRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7639451647657666269}
+  m_Enabled: 1
+  m_CastShadows: 1
+  m_ReceiveShadows: 1
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 2
+  m_RayTraceProcedural: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 3263931781923126087, guid: bfcdae02588fe9f41ace0f6a381422ec, type: 3}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 3
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_AdditionalVertexStreams: {fileID: 0}
+--- !u!1 &7946652724544895219
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 5041110010715005596}
+  - component: {fileID: 3010094038969139647}
+  - component: {fileID: 1429892644651766748}
+  - component: {fileID: 470599334237586092}
+  m_Layer: 0
+  m_Name: Far_Collider
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &5041110010715005596
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7946652724544895219}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0.0000000089252, y: 0.24499999, z: 0.645}
+  m_LocalScale: {x: 0.10001155, y: 0.11674639, z: 0.10819553}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1725559357518972788}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!65 &3010094038969139647
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7946652724544895219}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 1, y: 1, z: 1}
+  m_Center: {x: 0, y: 0, z: 0}
+--- !u!114 &1429892644651766748
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7946652724544895219}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 776f6140f70682f46affd69501cb7e13, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  partInfo:
+    partName: "\xD6n Far Grubu"
+    description: "Karanl\u0131kta y\xFCksek g\xF6r\xFCn\xFCrl\xFCk sa\u011Flayan
+      agresif tasar\u0131ml\u0131, \xE7ift projekt\xF6rl\xFC (Dual Projector) halojen/LED
+      destekli far sistemidir."
+    maintenanceTip: "Far cam\u0131n\u0131n \xE7izilmesini \xF6nlemek i\xE7in kuru
+      bezle silmeyin, nemli mikrofiber bez kullan\u0131n. Far y\xFCkseklik ayar\u0131n\u0131
+      y\xFCk durumunuza g\xF6re kontrol edin."
+    icon: {fileID: 0}
+  pulseIndicator: {fileID: 0}
+--- !u!114 &470599334237586092
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7946652724544895219}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3e18225639834b343bb00c27c1678941, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  ringRadius: 0.08
+  minScale: 0.08
+  maxScale: 0.13
+  pulseSpeed: 2
+  alwaysOnTopShader: {fileID: 4800000, guid: fa8fff465ec615c44aabcf13d980f963, type: 3}
+  normalColor: {r: 1, g: 0.55, b: 0, a: 0.9}
+  selectedColor: {r: 0, g: 0.85, b: 1, a: 1}
+--- !u!1 &8077967990106154887
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 6536471296101796902}
+  - component: {fileID: 4447577449278885071}
+  - component: {fileID: 8243259587547795750}
+  - component: {fileID: 6891806064419720388}
+  m_Layer: 0
+  m_Name: OnFren_Collider
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &6536471296101796902
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8077967990106154887}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0.302, y: 0.44599998, z: 0.384}
+  m_LocalScale: {x: 0.20032915, y: 0.11375653, z: 0.09343699}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1725559357518972788}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!65 &4447577449278885071
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8077967990106154887}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 1, y: 1, z: 1}
+  m_Center: {x: 0, y: 0, z: 0}
+--- !u!114 &8243259587547795750
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8077967990106154887}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 776f6140f70682f46affd69501cb7e13, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  partInfo:
+    partName: "\xD6n Fren Sistemi"
+    description: "Y\xFCksek durma g\xFCc\xFC sa\u011Flayan, \xF6nde 300 mm \xE7ap\u0131nda
+      geni\u015F papatya disk ve ABS (Kilitlenme Kar\u015F\u0131t\u0131 Fren Sistemi)
+      \xFCnitesidir."
+    maintenanceTip: "\xD6n fren, motosikletin ana durma g\xFCc\xFCd\xFCr. Balatalar\u0131n
+      a\u015F\u0131nma \xE7izgisini kontrol edin ve disk y\xFCzeyinde derin \xE7izikler
+      olu\u015Fmamas\u0131na dikkat edin."
+    icon: {fileID: 0}
+  pulseIndicator: {fileID: 0}
+--- !u!114 &6891806064419720388
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8077967990106154887}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3e18225639834b343bb00c27c1678941, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  ringRadius: 0.08
+  minScale: 0.08
+  maxScale: 0.13
+  pulseSpeed: 2
+  alwaysOnTopShader: {fileID: 4800000, guid: fa8fff465ec615c44aabcf13d980f963, type: 3}
+  normalColor: {r: 1, g: 0.55, b: 0, a: 0.9}
+  selectedColor: {r: 0, g: 0.85, b: 1, a: 1}
+--- !u!1 &9021236750035511000
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 338246722569972078}
+  - component: {fileID: 5945599960760355079}
+  - component: {fileID: 1999415135071968354}
+  - component: {fileID: 8031284151875411057}
+  m_Layer: 0
+  m_Name: Egzoz_Collider
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &338246722569972078
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 9021236750035511000}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0.16791178, y: -0.030318487, z: -0.027233383, w: 0.9849593}
+  m_LocalPosition: {x: 0.16, y: -0.232, z: -0.338}
+  m_LocalScale: {x: 0.17824242, y: 0.09706064, z: 0.11519418}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1725559357518972788}
+  m_LocalEulerAnglesHint: {x: 19.215, y: -4.183, z: -3.876}
+--- !u!65 &5945599960760355079
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 9021236750035511000}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 1, y: 1, z: 1}
+  m_Center: {x: 0, y: 0, z: 0}
+--- !u!114 &1999415135071968354
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 9021236750035511000}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 776f6140f70682f46affd69501cb7e13, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  partInfo:
+    partName: Egzoz Sistemi
+    description: "RS200'e \xF6zg\xFC, alt tarafa konumland\u0131r\u0131lm\u0131\u015F
+      (underbelly tarz\u0131na yak\u0131n) k\u0131sa tasar\u0131ml\u0131 ve Euro
+      5 standartlar\u0131na uyumlu egzoz sistemidir."
+    maintenanceTip: "Egzoz borusundaki paslanmalar\u0131 \xF6nlemek i\xE7in y\u0131kama
+      sonras\u0131 iyice kurulay\u0131n. Is\u0131 koruma kapa\u011F\u0131n\u0131n
+      vidalar\u0131n\u0131 gev\u015Femeye kar\u015F\u0131 ara s\u0131ra kontrol edin."
+    icon: {fileID: 0}
+  pulseIndicator: {fileID: 0}
+--- !u!114 &8031284151875411057
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 9021236750035511000}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3e18225639834b343bb00c27c1678941, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  ringRadius: 0.08
+  minScale: 0.08
+  maxScale: 0.13
+  pulseSpeed: 2
+  alwaysOnTopShader: {fileID: 4800000, guid: fa8fff465ec615c44aabcf13d980f963, type: 3}
+  normalColor: {r: 1, g: 0.55, b: 0, a: 0.9}
+  selectedColor: {r: 0, g: 0.85, b: 1, a: 1}
